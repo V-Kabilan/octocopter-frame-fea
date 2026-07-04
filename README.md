@@ -48,7 +48,8 @@ The frame withstands more than 15× the applied flight load with negligible defo
 
 - `FEA_Analysis_Summary.pdf` — condensed FEA results and interpretation
 - `FEA_Study_Report.pdf` — full Fusion 360 simulation report (mesh, contacts, loads, detailed results)
-- `frame-render.png` — CAD render of the coaxial octocopter frame
+- `model image.png` — CAD render of the coaxial octocopter frame
+- `Assem1 v42.step` — CAD file of the Octocopter
 
 ## Author
 
